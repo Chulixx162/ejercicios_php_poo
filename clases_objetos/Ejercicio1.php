@@ -1,7 +1,7 @@
 <?php
     namespace ejercicio1;
 
-    class caballos{
+    class Caballo{
        
 
         public string $nombre;
@@ -12,7 +12,7 @@
        
     }
 
-    $diamante = new caballos();
+    $diamante = new Caballo();
 
  
     $diamante->nombre = "Diamante Caótico de Salem";
@@ -29,7 +29,7 @@
     echo $diamante->andar . "<br>";
     echo $diamante->edad . "<br>";
 
-    $mixtura = new caballos();
+    $mixtura = new Caballo();
     $mixtura->nombre = "Mixtura de la Betulia FC";
     $mixtura->propietario = "Criadero La Cristalina";
     $mixtura->montador = "Fabián Camilo Cossío";
