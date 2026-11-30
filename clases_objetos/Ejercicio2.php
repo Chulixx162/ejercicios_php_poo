@@ -3,7 +3,6 @@
 
     class Moto{
        
-
         public string $nombre;
         public string $propietario;
         public string $tipo;
